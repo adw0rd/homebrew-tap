@@ -1,6 +1,6 @@
 cask "porebrik" do
-  version "2.22.357"
-  sha256 "1daadd979e2f0aa552d9976106b1611746fb9472a28eb517d01881b475e419a9"
+  version "2.22.714"
+  sha256 "972336ff786499a6c83939daf5261c79c02fa6288b67fd959e44e5ae976b46cb"
 
   url "https://github.com/adw0rd/homebrew-tap/releases/download/porebrik-v#{version}/porebrik-mac.zip"
   name "Поребрик"
