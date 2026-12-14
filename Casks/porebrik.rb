@@ -1,6 +1,6 @@
 cask "porebrik" do
-  version "2026.12.14.2"
-  sha256 "8b5cbee873a40e512993d0738524832775520e817dbabec8974c6ae7d9f729aa"
+  version "2026.12.15"
+  sha256 "7b0aebcf6c7d0bcb7bf7982a4edd09f439eb46c56832a858e61330cc2ed115e7"
 
   url "https://github.com/adw0rd/homebrew-tap/releases/download/porebrik-v#{version}/porebrik-mac.zip.001"
   name "Поребрик"
@@ -17,17 +17,17 @@ cask "porebrik" do
     require "resource"
 
     checksums = %w[
-      30cb0cf1ed0ba33c422fab8530cbb69820234582ad9dbdef939ad0c9d2a6a584
-      e3639001e094125caf07f00c3fa7a572c1bd6c7dd98dfc9b4369068a64e5b7fc
-      1505097bde31be635859430ce24b3dc21712a094def44ee9ba82cbd201eab9e5
-      5e96b63d94db8d17d78febb80e05d2e3d76345cedbeb86627a821f5b33dcc80d
-      679d4824e59fb0889eb08860c690fe6f48c77afa97f7bb3f8ecca4a9e45c9027
-      b0f47bd67bba03453da13f5d11ce277e2cc3de1445585487cba0b81ee9c9fe86
-      d3b2d18190f989dfe9ae4bba3342ac86ebdebf834f0b11427417dd7e1febe31e
-      e56108b8044fee908294854221da6131e6137cb92f2add10216e00cb57ec7a8c
-      df06040a74c88f614cb1d9de0e4a2ea5a272f7f215d640de80859eedbfc23c01
-      3a6df2e19d566ebebaa5292138d308dc5b99aa852543d431893ce9a622dcb037
-      f93e05ce99afb0ef8dddaf33f31c6077899a3e4e749cddabd942729db731d9d8
+      3727e7e6cc3ff5f4495226777e61331dec4bc3a90e1868b08bd67edb8016eb70
+      3fab9d7703757ffaf51aa7e9b9564c3395942276945fd47ac61cb27f57dc00aa
+      6f369f393923cf30804759634b2dc5d988afe220ea51db33a8a225901594b0fd
+      2b01980ace2e64e3af7081041f1a6a823776e2cdfbfb4663c360c978d1ec1784
+      989847d7cbe1d77d8e0aaeed42f9c15f25ffa49f12a88cd26673b3fead326942
+      016248b1b4b3bd201e9b3dc6d9ee245eb9b76ceb68d05d089e23216aa40818f8
+      22bf5236aee8dd77d7ccf692519753dcf8c2b40aa49679f4399c4ff5ad4679c0
+      d87bab0b81a5b27272c88aee630a3fc44aec142dd03017b4c03839a5481e840f
+      b7dbf039f109d7436855e37d240b3dc91808da8e238a6302fd1d4f5a2fbabcdd
+      ab72165c67186644b7dfa2e6cc325f03bd65a65deedb0193a432d7275233d56f
+      64bb991cb7a03ce8fed2a6abbf4d9f87f8ae4e4562ef1eaae74069ede9d679c5
     ]
     first = staged_path/"porebrik-mac.zip.001"
     archive = staged_path/"porebrik-mac.zip"
@@ -43,7 +43,7 @@ cask "porebrik" do
       end
     end
 
-    unless archive.sha256 == "2a7473ae159adb967230efa565903cc270bd593b6866ef732260075135323a75"
+    unless archive.sha256 == "37a1ee11858edd05685f40bff4efb768a8beea40f41e07f2e2630fa1e9fb3f3a"
       raise "Porebrik ZIP checksum mismatch"
     end
 
